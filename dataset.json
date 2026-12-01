@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "task": "Write a single Python function using boto3 that takes an S3 bucket name and returns the total number of objects stored in that bucket, handling pagination."
+    },
+    {
+      "task": "Write a JSON IAM policy document that allows read-only access (s3:GetObject and s3:ListBucket) to a single S3 bucket named 'reports-archive'."
+    },
+    {
+      "task": "Write a regular expression that matches valid AWS EC2 instance IDs, which start with 'i-' followed by either 8 or 17 hexadecimal characters."
+    }
+  ]
+}
