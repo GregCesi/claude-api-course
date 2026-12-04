@@ -2,3 +2,4 @@
 .env
 .ipynb_checkpoints/
 .history/
+__pycache__/
